@@ -176,6 +176,11 @@ Feel free to modify the dataset and adjust to your own tasks!
 * The `depth_min` and `depth_max` in ground truth cameras might be smaller or equal to zero (very few, when parsing *_cam.txt).
 * The rendered depth map and blended images might be empty as the textured mesh model is not necessarily to be complete (when dealing with *.pfm and *.jpg files).
 
+## Errata
+
+Recent advances in AI have encouraged us to carefully revisit our previous publications. During an AI-assisted review of the BlendedMVS paper, we identified a copy-and-paste error in Figure 5(c), where the red EPE curves for MVSNet and R-MVSNet were inadvertently duplicated.
+
+As we are currently unable to recover the original training logs from 2019, we advise readers to disregard these two curves and any comparisons based on them. The remaining experimental results continue to support the conclusion regarding the generalization ability of models trained on BlendedMVS. We apologize for this oversight.
 
 ## Changelog
 
@@ -195,3 +200,6 @@ Feel free to modify the dataset and adjust to your own tasks!
 ### 2025 Sep 8:
 * Download links by Github release
 * Update usages
+
+### 2026 Dec 25:
+* [Erratum for Figure 5(c) of the BlendedMVS paper](#errata)
